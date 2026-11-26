@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:background="@drawable/bg_urun_karti"
+    android:padding="12dp"
+    android:layout_marginBottom="10dp">
+
+    <ImageView
+        android:id="@+id/imgUrun"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:src="@drawable/ic_urun"
+        android:background="@drawable/bg_urun_ikon"
+        android:padding="14dp"
+        android:contentDescription="@string/urun_gorseli"/>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="14dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/txtUrunAdi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/urun_ornek_ad"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="@color/urun_metin_renk"/>
+
+        <TextView
+            android:id="@+id/txtUrunFiyat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/urun_ornek_fiyat"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/urun_fiyat_renk"
+            android:layout_marginTop="4dp"/>
+
+        <TextView
+            android:id="@+id/txtUrunKategori"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/urun_ornek_kategori"
+            android:textSize="13sp"
+            android:textColor="@color/urun_ikincil_renk"
+            android:layout_marginTop="5dp"/>
+
+        <TextView
+            android:id="@+id/txtUrunStok"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/urun_ornek_stok"
+            android:textSize="13sp"
+            android:textColor="@color/urun_ikincil_renk"
+            android:layout_marginTop="2dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>

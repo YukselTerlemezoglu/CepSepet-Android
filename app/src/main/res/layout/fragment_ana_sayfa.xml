@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/magaza_zemin"
+    android:padding="16dp">
+
+    <!-- Sayfa başlığı -->
+    <TextView
+        android:id="@+id/txtAnaSayfaBaslik"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/kesfet_baslik"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="@color/urun_metin_renk"/>
+
+    <!-- Hoş geldin mesajı -->
+    <TextView
+        android:id="@+id/txtHosGeldin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/hos_geldin_kisi"
+        android:textSize="15sp"
+        android:textColor="@color/urun_ikincil_renk"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="18dp"/>
+
+    <!-- Arama alanı -->
+    <EditText
+        android:id="@+id/edtUrunAra"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:background="@drawable/bg_giris_alan"
+        android:hint="@string/urun_ara_ipucu"
+        android:inputType="text"
+        android:singleLine="true"
+        android:imeOptions="actionSearch"
+        android:padding="14dp"
+        android:textSize="15sp"
+        android:textColor="@color/urun_metin_renk"
+        android:textColorHint="@color/urun_ikincil_renk"/>
+
+    <!-- Kategori başlığı -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/kategori_baslik"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/urun_metin_renk"
+        android:layout_marginTop="18dp"
+        android:layout_marginBottom="10dp"/>
+
+    <!-- Yatay kategori listesi -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:id="@+id/kategoriAlani"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"/>
+
+    </HorizontalScrollView>
+
+    <!-- Ürün başlığı -->
+    <TextView
+        android:id="@+id/txtUrunlerBaslik"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/urunler_baslik"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/urun_metin_renk"
+        android:layout_marginTop="18dp"/>
+
+    <!-- Ürün sayısı -->
+    <TextView
+        android:id="@+id/txtUrunlerAciklama"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/veritabani_hazirlaniyor"
+        android:textSize="13sp"
+        android:textColor="@color/urun_ikincil_renk"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- RecyclerView ürün listesi -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvUrunler"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingBottom="8dp"/>
+
+    <!-- Ürün yönetimi -->
+    <Button
+        android:id="@+id/btnUrunYonetimi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/urun_yonetimi"
+        android:textAllCaps="false"
+        android:backgroundTint="@color/urun_fiyat_renk"
+        android:textColor="@color/white"
+        android:layout_marginTop="8dp"/>
+
+</LinearLayout>

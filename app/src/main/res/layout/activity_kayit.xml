@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true"
+    android:background="@color/magaza_zemin">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp">
+
+        <!-- Uygulama simgesi -->
+        <ImageView
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:src="@drawable/ic_urun"
+            android:background="@drawable/bg_urun_ikon"
+            android:padding="16dp"
+            android:contentDescription="@string/app_name"/>
+
+        <!-- Başlık -->
+        <TextView
+            android:id="@+id/txtKayitBaslik"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/kayit_baslik"
+            android:textColor="@color/urun_metin_renk"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="16dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/kayit_alt_metin"
+            android:textColor="@color/urun_ikincil_renk"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="28dp"/>
+
+        <!-- Ad Soyad -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/ad_soyad"
+            android:textColor="@color/urun_metin_renk"
+            android:textStyle="bold"
+            android:layout_marginBottom="6dp"/>
+
+        <EditText
+            android:id="@+id/edtAdSoyad"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:background="@drawable/bg_giris_alan"
+            android:hint="@string/kayit_ad_ipucu"
+            android:inputType="textPersonName"
+            android:autofillHints="personName"
+            android:singleLine="true"
+            android:padding="16dp"
+            android:textSize="15sp"
+            android:textColor="@color/urun_metin_renk"
+            android:textColorHint="@color/urun_ikincil_renk"/>
+
+        <!-- Kullanıcı Adı -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/kullanici_adi"
+            android:textColor="@color/urun_metin_renk"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="6dp"/>
+
+        <EditText
+            android:id="@+id/edtKayitKullaniciAdi"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:background="@drawable/bg_giris_alan"
+            android:hint="@string/giris_kullanici_ipucu"
+            android:inputType="text"
+            android:autofillHints="newUsername"
+            android:singleLine="true"
+            android:padding="16dp"
+            android:textSize="15sp"
+            android:textColor="@color/urun_metin_renk"
+            android:textColorHint="@color/urun_ikincil_renk"/>
+
+        <!-- Şifre -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/sifre"
+            android:textColor="@color/urun_metin_renk"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="6dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@drawable/bg_giris_alan">
+
+            <EditText
+                android:id="@+id/edtKayitSifre"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@android:color/transparent"
+                android:hint="@string/giris_sifre_ipucu"
+                android:inputType="textPassword"
+                android:autofillHints="newPassword"
+                android:singleLine="true"
+                android:paddingStart="16dp"
+                android:paddingEnd="8dp"
+                android:textSize="15sp"
+                android:textColor="@color/urun_metin_renk"
+                android:textColorHint="@color/urun_ikincil_renk"/>
+
+            <ImageButton
+                android:id="@+id/btnKayitSifreGoster"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/ic_goz_acik"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/sifre_goster"
+                android:padding="12dp"/>
+
+        </LinearLayout>
+
+        <!-- E-posta -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/eposta"
+            android:textColor="@color/urun_metin_renk"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="6dp"/>
+
+        <EditText
+            android:id="@+id/edtEposta"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:background="@drawable/bg_giris_alan"
+            android:hint="@string/kayit_eposta_ipucu"
+            android:inputType="textEmailAddress"
+            android:autofillHints="emailAddress"
+            android:singleLine="true"
+            android:padding="16dp"
+            android:textSize="15sp"
+            android:textColor="@color/urun_metin_renk"
+            android:textColorHint="@color/urun_ikincil_renk"/>
+
+        <!-- Kayıt Butonu -->
+        <Button
+            android:id="@+id/btnKaydiTamamla"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="52dp"
+            android:text="@string/kaydi_tamamla"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/urun_fiyat_renk"
+            android:layout_marginTop="24dp"/>
+
+        <!-- Geri Dön -->
+        <Button
+            android:id="@+id/btnKayitGeri"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="52dp"
+            android:text="@string/geri_don"
+            android:textAllCaps="false"
+            android:textColor="@color/urun_fiyat_renk"
+            android:backgroundTint="@color/magaza_ikon_arkaplan"
+            android:layout_marginTop="8dp"/>
+
+    </LinearLayout>
+</ScrollView>

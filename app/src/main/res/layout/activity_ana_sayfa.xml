@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/drawerLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <!-- Ana ekran -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="@color/magaza_zemin">
+
+        <!-- Üst menü çubuğu -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="8dp"
+            android:background="@color/urun_fiyat_renk">
+
+            <ImageButton
+                android:id="@+id/btnMenuAc"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/ic_menu"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/menu_ac"/>
+
+            <TextView
+                android:id="@+id/txtUstBaslik"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/app_name"
+                android:textColor="@color/white"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:layout_marginStart="12dp"/>
+        </LinearLayout>
+
+        <!-- Sayfalar burada açılır -->
+        <androidx.fragment.app.FragmentContainerView
+            android:id="@+id/fragmentKapsayici"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"/>
+
+    </LinearLayout>
+
+    <!-- Soldan açılan menü -->
+    <LinearLayout
+        android:layout_width="280dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="@color/magaza_zemin">
+
+        <!-- Menü başlığı -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/urun_fiyat_renk"
+            android:padding="20dp"
+            android:layout_marginBottom="24dp">
+
+            <TextView
+                android:id="@+id/txtMenuBaslik"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/app_name"
+                android:textColor="@color/white"
+                android:textSize="26sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/magaza_aciklama"
+                android:textColor="@color/white"
+                android:textSize="13sp"
+                android:layout_marginTop="6dp"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnMenuAnaSayfa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/ana_sayfa"
+            android:textAllCaps="false"
+            android:backgroundTint="@color/magaza_ikon_arkaplan"
+            android:textColor="@color/urun_metin_renk"/>
+
+        <Button
+            android:id="@+id/btnMenuHesabim"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/hesabim"
+            android:textAllCaps="false"
+            android:backgroundTint="@color/magaza_ikon_arkaplan"
+            android:textColor="@color/urun_metin_renk"/>
+
+        <Button
+            android:id="@+id/btnMenuIletisim"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/iletisim"
+            android:textAllCaps="false"
+            android:backgroundTint="@color/magaza_ikon_arkaplan"
+            android:textColor="@color/urun_metin_renk"/>
+
+        <Button
+            android:id="@+id/btnMenuKvkk"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/kvkk"
+            android:textAllCaps="false"
+            android:backgroundTint="@color/magaza_ikon_arkaplan"
+            android:textColor="@color/urun_metin_renk"/>
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"/>
+
+        <Button
+            android:id="@+id/btnMenuCikis"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/cikis_yap"
+            android:textAllCaps="false"
+            android:backgroundTint="@color/urun_fiyat_renk"
+            android:textColor="@color/white"/>
+
+    </LinearLayout>
+
+</androidx.drawerlayout.widget.DrawerLayout>

@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/txtYonetimBaslik"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/urun_yonetimi"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/txtUrunSayisi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/urunler_yukleniyor"
+            android:textSize="16sp"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:id="@+id/txtYonetimAciklama"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/urun_sec_aciklama"
+            android:textSize="14sp"
+            android:layout_marginBottom="12dp"/>
+
+        <Spinner
+            android:id="@+id/spUrunSec"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:contentDescription="@string/urun_sec_aciklama"/>
+
+        <EditText
+            android:id="@+id/edtUrunAdi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/urun_ad_hint"
+            android:inputType="textCapWords"
+            android:layout_marginTop="16dp"/>
+
+        <EditText
+            android:id="@+id/edtUrunAdet"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/urun_adet_hint"
+            android:inputType="number"
+            android:layout_marginTop="8dp"/>
+
+        <EditText
+            android:id="@+id/edtUrunFiyat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/urun_fiyat_hint"
+            android:inputType="numberDecimal"
+            android:layout_marginTop="8dp"/>
+
+        <EditText
+            android:id="@+id/edtUrunKategori"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/urun_kategori_hint"
+            android:inputType="textCapWords"
+            android:layout_marginTop="8dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="20dp">
+
+            <Button
+                android:id="@+id/btnUrunEkle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:backgroundTint="@color/urun_fiyat_renk"
+                android:textColor="@color/white"
+                android:text="@string/urun_ekle_btn"/>
+
+            <Button
+                android:id="@+id/btnUrunGuncelle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:backgroundTint="@color/urun_fiyat_renk"
+                android:textColor="@color/white"
+                android:text="@string/urun_guncelle_btn"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+
+            <Button
+                android:id="@+id/btnUrunSil"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:backgroundTint="@color/urun_sil_renk"
+                android:textColor="@color/white"
+                android:text="@string/urun_sil_btn"/>
+
+            <Button
+                android:id="@+id/btnUrunTemizle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:backgroundTint="@color/urun_fiyat_renk"
+                android:textColor="@color/white"
+                android:text="@string/form_temizle_btn"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnYonetimGeri"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/geri_don"
+            android:backgroundTint="@color/urun_fiyat_renk"
+            android:textColor="@color/white"
+            android:layout_marginTop="16dp"/>
+
+    </LinearLayout>
+</ScrollView>

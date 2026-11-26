@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    //Giris-Main
+    <string name="app_name">CepSepet</string>
+    <string name="giris_baslik">CepSepet\'e Hoş Geldin</string>
+    <string name="kullanici_adi">Kullanıcı Adı</string>
+    <string name="sifre">Şifre</string>
+    <string name="giris_yap">Giriş Yap</string>
+    <string name="kayit_ol">Kayıt Ol</string>
+    <string name="bos_alan">Kullanıcı adı ve şifreyi giriniz.</string>
+    <string name="giris_demo">Giriş sistemi sonraki aşamada eklenecek.</string>
+    <string name="kayit_demo">Kayıt sayfası sonraki aşamada eklenecek.</string>
+    //Kayit
+    <string name="kayit_baslik">Yeni Hesap Oluştur</string>
+    <string name="ad_soyad">Ad Soyad</string>
+    <string name="eposta">E-posta</string>
+    <string name="kaydi_tamamla">Kaydı Tamamla</string>
+    <string name="geri_don">Geri Dön</string>
+    <string name="tum_alanlar">Lütfen tüm alanları doldurun.</string>
+    <string name="gecersiz_eposta">Geçerli bir e-posta adresi giriniz.</string>
+    <string name="kisa_sifre">Şifre en az 6 karakter olmalıdır.</string>
+    <string name="kayit_basarili">Kayıt başarılı! Şimdi giriş yapabilirsiniz.</string>
+    <string name="zaten_kayitli">Bu cihazda zaten kayıtlı bir kullanıcı var.</string>
+    <string name="kayit_hatasi">Kayıt sırasında bir hata oluştu.</string>
+    //Giris Kontrol
+    <string name="giris_hatali">Kullanıcı adı veya şifre hatalı!</string>
+    <string name="giris_sistem_hatasi">Giriş doğrulanamadı. Tekrar deneyin.</string>
+    <string name="ana_sayfa">Ana Sayfa</string>
+    <string name="hos_geldin_kisi">Hoş geldin, %1$s!</string>
+    <string name="urunler_yakinda">Ürünler burada listelenecek.</string>
+    <string name="urunler_baslik">Ürünlerimiz</string>
+    <string name="cikis_yap">Çıkış Yap</string>
+    //SQL
+    <string name="veritabani_hazirlaniyor">Ürün veritabanı hazırlanıyor...</string>
+    <string name="veritabani_hazir">%1$d ürün listeleniyor</string>
+    <string name="veritabani_hata">Veritabanı açılırken hata oluştu.</string>
+    //Urun
+    <string name="urun_fiyat">%1$s TL</string>
+    <string name="urun_stok">Stok: %1$d adet</string>
+    <string name="urun_kategori">Kategori: %1$s</string>
+    <string name="urun_ornek_ad">Ürün Adı</string>
+    <string name="urun_ornek_fiyat">0,00 TL</string>
+    <string name="urun_ornek_stok">Stok: 0 adet</string>
+    <string name="urun_ornek_kategori">Kategori</string>
+    //Urun+
+    <string name="urun_yonetimi">Ürün Yönetimi</string>
+    <string name="urun_sec_aciklama">Düzenlemek veya silmek için ürün seçin. Yeni ürün eklemek için Yeni Ürün seçeneğini kullanın.</string>
+    <string name="urun_yeni_sec">Yeni Ürün</string>
+    <string name="urun_ad_hint">Ürün Adı</string>
+    <string name="urun_adet_hint">Stok Adedi</string>
+    <string name="urun_fiyat_hint">Fiyat (TL)</string>
+    <string name="urun_kategori_hint">Kategori</string>
+    <string name="urun_ekle_btn">Ürün Ekle</string>
+    <string name="urun_guncelle_btn">Güncelle</string>
+    <string name="urun_sil_btn">Ürün Sil</string>
+    <string name="form_temizle_btn">Temizle</string>
+    <string name="urunler_yukleniyor">Ürünler yükleniyor...</string>
+    <string name="urun_yonetim_sayisi">%1$d ürün kayıtlı</string>
+    <string name="urun_bos_alan">Bütün alanları doldurun.</string>
+    <string name="urun_gecersiz_deger">Stok sıfır veya üzeri, fiyat sıfırdan büyük olmalıdır.</string>
+    <string name="urun_once_secin">Önce listeden bir ürün seçin.</string>
+    <string name="urun_once_yeni">Yeni ürün eklemek için Yeni Ürün seçeneğini seçin.</string>
+    <string name="urun_eklendi">Ürün başarıyla eklendi.</string>
+    <string name="urun_guncellendi">Ürün başarıyla güncellendi.</string>
+    <string name="urun_silindi">Ürün başarıyla silindi.</string>
+    <string name="urun_bulunamadi">İşlem yapılacak ürün bulunamadı.</string>
+    <string name="urun_islem_hatasi">Veritabanı işlemi başarısız oldu.</string>
+    <string name="urun_sil_onay_baslik">Ürün Silinsin mi?</string>
+    <string name="urun_sil_onay_mesaj">%1$s adlı ürünü silmek istiyor musunuz?</string>
+    <string name="urun_sil_onay_btn">Evet, Sil</string>
+    <string name="urun_iptal">Vazgeç</string>
+    //Menu
+    <string name="magaza_aciklama">Alışveriş uygulaması</string>
+    <string name="menu_ac">Menüyü Aç</string>
+    <string name="hesabim">Hesabım</string>
+    <string name="iletisim">İletişim</string>
+    <string name="kvkk">KVKK</string>
+    <string name="hesap_bilgileri">Ad Soyad: %1$s\n\nKullanıcı Adı: %2$s\n\nE-posta: %3$s</string>
+    <string name="iletisim_bilgi">CepSepet, Mobil Uygulama Geliştirme dersi kapsamında hazırlanmış bir alışveriş uygulamasıdır.\n\nÖrnek e-posta: destek@cepsepet.example\n\nBu adres demo amaçlıdır ve gerçek bir destek hizmeti sunmaz.</string>
+    <string name="kvkk_bilgi">CepSepet uygulamasında kullanıcı bilgileri cihaz üzerinde SharedPreferences ile saklanmaktadır.\n\nÜrün bilgileri SQLite veritabanında tutulmaktadır.\n\nBu uygulama eğitim amaçlıdır ve gerçek bir alışveriş hizmeti sunmamaktadır.\n\nBu sayfa örnek bilgilendirme metnidir; resmi bir KVKK aydınlatma metni değildir.</string>
+    //Urun Gorsel
+    <string name="urun_gorseli">Ürün görseli</string>
+    //Giris Ekrani
+    <string name="giris_alt_metin">Alışverişe başlamak için giriş yap</string>
+    <string name="giris_kullanici_ipucu">Kullanıcı adını gir</string>
+    <string name="giris_sifre_ipucu">Şifreni gir</string>
+    <string name="giris_alt_bilgi">CepSepet - Mobil Uygulama Projesi</string>
+    //Sifre
+    <string name="sifre_goster">Şifreyi Göster</string>
+    <string name="sifre_gizle">Şifreyi Gizle</string>
+    //Kayit Ekrani
+    <string name="kayit_alt_metin">CepSepet hesabını oluştur</string>
+    <string name="kayit_ad_ipucu">Adını ve soyadını gir</string>
+    <string name="kayit_eposta_ipucu">ornek@eposta.com</string>
+    //Urun Arama Filtreleme
+    <string name="kesfet_baslik">Keşfet</string>
+    <string name="urun_ara_ipucu">Ürün ara...</string>
+    <string name="kategori_baslik">Kategoriler</string>
+    <string name="tum_kategoriler">Tümü</string>
+    <string name="filtre_urun_sayisi">%1$d ürün gösteriliyor</string>
+    <string name="eslesen_urun_yok">Eşleşen ürün bulunamadı.</string>
+</resources>

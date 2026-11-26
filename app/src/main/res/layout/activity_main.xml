@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true"
+    android:background="@color/magaza_zemin">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp">
+
+        <!-- Uygulama simgesi -->
+        <ImageView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/ic_urun"
+            android:background="@drawable/bg_urun_ikon"
+            android:padding="18dp"
+            android:contentDescription="@string/app_name"/>
+
+        <!-- Uygulama adı -->
+        <TextView
+            android:id="@+id/txtBaslik"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/app_name"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="@color/urun_metin_renk"
+            android:gravity="center"
+            android:layout_marginTop="16dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/giris_alt_metin"
+            android:textColor="@color/urun_ikincil_renk"
+            android:textSize="15sp"
+            android:gravity="center"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="40dp"/>
+
+        <!-- Kullanıcı adı -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/kullanici_adi"
+            android:textColor="@color/urun_metin_renk"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/edtKullaniciAdi"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:background="@drawable/bg_giris_alan"
+            android:hint="@string/giris_kullanici_ipucu"
+            android:inputType="text"
+            android:maxLines="1"
+            android:autofillHints="username"
+            android:padding="16dp"
+            android:textSize="15sp"
+            android:textColor="@color/urun_metin_renk"
+            android:textColorHint="@color/urun_ikincil_renk"/>
+
+        <!-- Şifre -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/sifre"
+            android:textColor="@color/urun_metin_renk"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Şifre alanı ve göz butonu -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@drawable/bg_giris_alan">
+
+            <EditText
+                android:id="@+id/edtSifre"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@android:color/transparent"
+                android:hint="@string/giris_sifre_ipucu"
+                android:inputType="textPassword"
+                android:autofillHints="password"
+                android:paddingStart="16dp"
+                android:paddingEnd="8dp"
+                android:singleLine="true"
+                android:textSize="15sp"
+                android:textColor="@color/urun_metin_renk"
+                android:textColorHint="@color/urun_ikincil_renk"/>
+
+            <ImageButton
+                android:id="@+id/btnSifreGoster"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/ic_goz_acik"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/sifre_goster"
+                android:padding="12dp"/>
+        </LinearLayout>
+
+        <!-- Giriş butonu -->
+        <Button
+            android:id="@+id/btnGirisYap"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="52dp"
+            android:text="@string/giris_yap"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/urun_fiyat_renk"
+            android:layout_marginTop="28dp"/>
+
+        <!-- Kayıt butonu -->
+        <Button
+            android:id="@+id/btnKayitOl"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="52dp"
+            android:text="@string/kayit_ol"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:textColor="@color/urun_fiyat_renk"
+            android:backgroundTint="@color/magaza_ikon_arkaplan"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Alt açıklama -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/giris_alt_bilgi"
+            android:textColor="@color/urun_ikincil_renk"
+            android:textSize="12sp"
+            android:gravity="center"
+            android:layout_marginTop="32dp"/>
+
+    </LinearLayout>
+</ScrollView>

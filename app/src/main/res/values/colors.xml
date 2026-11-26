@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    //Urun kartlari
+    <color name="urun_kart_arkaplan">#FFFFFF</color>
+    <color name="urun_fiyat_renk">#30574C</color>
+    <color name="urun_metin_renk">#29473C</color>
+    <color name="urun_ikincil_renk">#65776D</color>
+    <color name="urun_sil_renk">#B34A46</color>
+
+    //Menu
+    <color name="menu_ikon_renk">#FFFFFF</color>
+    <color name="menu_arkaplan">#FFFFFF</color>
+
+    //Magaza Tasarimi
+    <color name="magaza_zemin">#F7F7F1</color>
+    <color name="magaza_cizgi">#E1E8E0</color>
+    <color name="magaza_ikon_arkaplan">#E9F0E8</color>
+</resources>
