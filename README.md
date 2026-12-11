@@ -1,46 +1,185 @@
-CepSepet 📱
-CepSepet, Android Studio'da Java ve XML kullanılarak geliştirilmiş, ürün listeleme ve yönetimi odaklı bir Android uygulamasıdır. Mobil Uygulama Geliştirme dersi kapsamında hazırlanmıştır.
 
-Uygulama, kullanıcı kaydı ve giriş işlemlerinin yanı sıra ürün ekleme, listeleme, güncelleme, silme, arama ve kategoriye göre filtreleme özelliklerini içerir. Veriler cihaz üzerinde yerel olarak saklanır.
+# CepSepet — Android Product Management Application
 
-Özellikler
-- Kullanıcı kaydı ve giriş: Kullanıcı bilgilerini kaydetme ve giriş doğrulama
-- Yerel veri saklama: Kullanıcı bilgileri için SharedPreferences, ürün kayıtları için SQLite
-- Ürün yönetimi: Ürün adı, stok adedi, fiyat ve kategori bilgileriyle ürün ekleme, güncelleme ve silme
-- Ürün listesi: RecyclerView ile ürünleri kartlar halinde görüntüleme
-- Arama ve filtreleme: Ürün adına göre arama ve kategori seçimi; iki filtreyi birlikte kullanabilme
-- Navigasyon menüsü: Ana Sayfa, Hesabım, İletişim, KVKK ve Çıkış Yap bölümleri
-- Arayüz: XML tabanlı ekranlar, ürün kartları ve şifre göster/gizle seçeneği
-İlk kurulumda veritabanına 10 örnek ürün eklenir.
+CepSepet is a native Android application developed using Java and XML in Android Studio. The project was created as part of the Mobile Application Development course at Yozgat Bozok University.
 
-Kullanılan Teknolojiler
-Teknoloji	Kullanım amacı
-Java	Uygulama mantığı
-XML	Arayüz tasarımı
-SQLite / SQLiteOpenHelper	Ürün veritabanı ve CRUD işlemleri
-SharedPreferences	Kullanıcı bilgilerinin yerel olarak saklanması
-RecyclerView / Adapter	Ürün listesinin gösterilmesi
-Fragment / DrawerLayout	Sayfa içerikleri ve yan menü
-Android Studio / Gradle	Geliştirme ve derleme
+The application demonstrates local database management, user authentication, CRUD operations, dynamic product listing, and Android user interface development.
 
+## Key Features
 
-Nasıl Çalışır?
-1. Kullanıcı kayıt ekranından hesap oluşturur ve giriş yapar.
-2. Ana Sayfa'da ürünler listelenir. Ürünler aratılabilir ve kategoriye göre filtrelenebilir.
-3. Ürün Yönetimi ekranında yeni ürün eklenebilir, mevcut ürünler düzenlenebilir veya silinebilir.
-4. Ana Sayfa'ya dönüldüğünde güncel ürünler yeniden yüklenir.
-5. 
-Kurulum
-1. Bu repository'yi klonlayın:
-   git clone https://github.com/YukselTerlemezoglu/CepSepet-Android.git
-2. Projeyi Android Studio ile açın.
-3. Gradle senkronizasyonunun tamamlanmasını bekleyin. Gerekli Android SDK bileşenleri istenirse kurun.
-4. Bir Android emülatörü veya USB hata ayıklaması açık bir Android cihaz seçip Run ile uygulamayı başlatın.
+### User Authentication
+- User registration and login.
+- Local user account management.
+- PBKDF2-based password hashing with salt.
+- Password visibility toggle.
 
-Veri Saklama ve Kapsam
-- Ürünler cihazdaki yerel SQLite veritabanında saklanır; uzak bir sunucu kullanılmaz.
-- Kullanıcı bilgileri SharedPreferences üzerinde tutulur. Parola, düz metin yerine salt ile PBKDF2 tabanlı bir özet kullanılarak doğrulanır.
-- Proje eğitim amaçlıdır; gerçek alışveriş, sepet, ödeme veya çevrimiçi kullanıcı hesabı sistemi içermez.
+### Product Management
+- Create, read, update, and delete (CRUD) operations.
+- Product name, stock quantity, price, and category management.
+- Local SQLite database integration.
+- Automatic initialization with 10 sample products.
 
-Proje Durumu
-Ders projesi kapsamında geliştirilmiş ve temel özellikleri test edilmiştir. İleride yeni özellikler ve tasarım iyileştirmeleri eklenebilir.
+### Search and Filtering
+- Product search by name.
+- Category-based filtering.
+- Combined search and category filtering.
+- Dynamic product listing using RecyclerView.
+
+### User Interface and Navigation
+- XML-based Android user interfaces.
+- Card-based product listing.
+- Navigation drawer with fragment-based screens.
+- Home, My Account, Contact, Privacy Policy (KVKK), and Logout sections.
+- Automatic product list refresh when returning to the home screen.
+
+---
+
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Java | Application and business logic |
+| XML | User interface design |
+| SQLite | Local relational database |
+| SQLiteOpenHelper | Database creation and management |
+| SharedPreferences | Local user data storage |
+| PBKDF2 | Password hashing |
+| RecyclerView | Dynamic product listing |
+| Adapter | Data binding and list management |
+| Fragment | Modular screen management |
+| DrawerLayout | Navigation drawer |
+| Android Studio | Development environment |
+| Gradle | Build and dependency management |
+
+---
+
+## Application Architecture
+
+The application separates user interface components, product data management, and local user authentication.
+
+```mermaid
+flowchart TD
+    A[User] --> B[Android Application]
+    B --> C[Authentication]
+    B --> D[Product Management]
+    B --> E[Home Screen]
+    C --> F[SharedPreferences]
+    D --> G[SQLite Database]
+    G --> H[RecyclerView Adapter]
+    H --> E
+```
+
+### Data Management
+
+The application uses two local storage mechanisms:
+
+- **SharedPreferences:** Stores local user account information.
+- **SQLite:** Stores structured product records and handles CRUD operations.
+
+The product list is refreshed when the user returns to the home screen, ensuring that recently added, updated, or deleted products are displayed.
+
+---
+
+## Application Workflow
+
+1. The user creates a local account and logs in.
+2. Available products are displayed on the home screen.
+3. Products can be searched by name or filtered by category.
+4. The Product Management screen allows users to add, update, or delete products.
+5. Returning to the home screen refreshes the product list.
+
+---
+
+## Getting Started
+
+### Prerequisites
+
+- Android Studio
+- Android SDK
+- Git
+- Android emulator or physical Android device
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/YukselTerlemezoglu/CepSepet-Android.git
+cd CepSepet-Android
+```
+
+### 2. Open the Project
+
+Open the project directory in Android Studio.
+
+### 3. Synchronize Gradle
+
+Allow Android Studio to complete Gradle synchronization and install any required Android SDK components.
+
+### 4. Run the Application
+
+Select an Android emulator or connect a physical Android device with USB debugging enabled.
+
+Click the **Run** button in Android Studio to build and launch the application.
+
+---
+
+## Data Storage and Security
+
+- Product records are stored locally using SQLite.
+- User account information is stored using SharedPreferences.
+- Password verification uses salted PBKDF2-based hashes instead of plain-text passwords.
+- The application does not require a remote server or external database.
+
+The authentication system is designed for educational, local application use and is not intended as a production-grade online authentication service.
+
+---
+
+## Technical Focus
+
+This project demonstrates practical experience with:
+
+- Native Android development.
+- Java and object-oriented programming.
+- Relational database management.
+- SQL and CRUD operations.
+- Local user authentication.
+- Password hashing.
+- RecyclerView and Adapter implementation.
+- Fragment-based navigation.
+- Android lifecycle management.
+- Search and filtering algorithms.
+- Local data persistence.
+
+---
+
+## Project Scope
+
+CepSepet is an educational product management application.
+
+The current version does not include:
+
+- Online shopping or payment processing.
+- Shopping cart functionality.
+- Remote database synchronization.
+- Cloud-based user accounts.
+- External backend services.
+
+---
+
+## Project Status
+
+Developed as a university course project with implemented and tested core functionality.
+
+Future improvements may include additional features, interface enhancements, and backend integration.
+
+---
+
+## Author
+
+**Yüksel Terlemezoğlu**
+
+Computer Engineering Student at Yozgat Bozok University.
+
+Interested in Artificial Intelligence, Backend Development, and Software Engineering.
+
+- [GitHub](https://github.com/YukselTerlemezoglu)
+- [LinkedIn](https://www.linkedin.com/in/yukselt/)
